@@ -1,0 +1,33 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.iml
+
+# Spring Boot
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.iws
+*.ipr
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+application-local.properties
+application-prod.properties
+
+# Test output
+surefire-reports/
